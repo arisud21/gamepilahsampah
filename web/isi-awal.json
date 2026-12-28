@@ -1,0 +1,563 @@
+{
+ "peran": {
+  "p": {
+   "nama": "PAUD dan SD",
+   "ket": "Mulai dari dua wadah",
+   "ikon": "pisang",
+   "level": [
+    {
+     "nama": "Dua wadah",
+     "w": "od",
+     "tk": [
+      1
+     ],
+     "n": 6
+    },
+    {
+     "nama": "Empat wadah",
+     "w": "odbr",
+     "tk": [
+      1
+     ],
+     "n": 8
+    },
+    {
+     "nama": "Kejar waktu",
+     "w": "odbr",
+     "tk": [
+      1,
+      2
+     ],
+     "n": 8,
+     "waktu": 90
+    }
+   ]
+  },
+  "s": {
+   "nama": "SMP dan SMA",
+   "ket": "Empat wadah dan lebih cepat",
+   "ikon": "botol",
+   "level": [
+    {
+     "nama": "Empat wadah",
+     "w": "odbr",
+     "tk": [
+      1,
+      2
+     ],
+     "n": 10
+    },
+    {
+     "nama": "Kejar waktu",
+     "w": "odbr",
+     "tk": [
+      1,
+      2
+     ],
+     "n": 12,
+     "waktu": 60
+    },
+    {
+     "nama": "Sampah menjebak",
+     "w": "odbr",
+     "tk": [
+      3
+     ],
+     "n": 10,
+     "perSoal": 10
+    }
+   ]
+  },
+  "w": {
+   "nama": "Warga umum",
+   "ket": "Sampah rumah tangga sehari-hari",
+   "ikon": "jelantah",
+   "level": [
+    {
+     "nama": "Sampah di rumah",
+     "w": "odbr",
+     "tk": [
+      1,
+      2
+     ],
+     "n": 10
+    },
+    {
+     "nama": "Yang sering keliru",
+     "w": "odbr",
+     "tk": [
+      3
+     ],
+     "n": 10
+    },
+    {
+     "nama": "Kejar waktu",
+     "w": "odbr",
+     "tk": [
+      1,
+      2,
+      3
+     ],
+     "n": 15,
+     "waktu": 90
+    }
+   ]
+  }
+ },
+ "video": {
+  "judul": "Sosialisasi pemilahan sampah berdasarkan jenisnya",
+  "sumber": "https://www.youtube.com/watch?v=4oPhLOHOPNI"
+ },
+ "soal": [
+  {
+   "id": "pisang",
+   "nama": "Kulit pisang",
+   "w": "o",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Kulit pisang mudah membusuk, jadi termasuk organik.",
+   "aksi": "Masukkan ke komposter atau berikan untuk pakan maggot.",
+   "g": "pisang"
+  },
+  {
+   "id": "nasi",
+   "nama": "Sisa nasi",
+   "w": "o",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Sisa makanan mudah terurai, jadi masuk organik.",
+   "aksi": "Tiriskan kuahnya dulu supaya kompos tidak becek dan bau.",
+   "g": "nasi"
+  },
+  {
+   "id": "apel",
+   "nama": "Sisa apel",
+   "w": "o",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Sisa buah bisa berubah menjadi kompos.",
+   "aksi": "Potong kecil supaya lebih cepat terurai.",
+   "g": "apel"
+  },
+  {
+   "id": "daun",
+   "nama": "Daun kering",
+   "w": "o",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Daun kering bisa menjadi pupuk untuk tanaman.",
+   "aksi": "Campurkan dengan sampah dapur agar kompos seimbang. Jangan dibakar.",
+   "g": "daun"
+  },
+  {
+   "id": "sayur",
+   "nama": "Sayur layu",
+   "w": "o",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Sayur berasal dari tumbuhan dan mudah membusuk.",
+   "aksi": "Cocok untuk kompos atau pakan maggot.",
+   "g": "sayur"
+  },
+  {
+   "id": "ikan",
+   "nama": "Duri ikan",
+   "w": "o",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Duri ikan adalah sisa makanan, jadi termasuk organik.",
+   "aksi": "Tutup rapat komposter agar tidak mengundang lalat dan kucing.",
+   "g": "ikan"
+  },
+  {
+   "id": "telur",
+   "nama": "Cangkang telur",
+   "w": "o",
+   "tk": 2,
+   "peran": "psw",
+   "jelas": "Cangkang telur bisa hancur dan menyuburkan tanah.",
+   "aksi": "Remukkan dulu sebelum masuk komposter.",
+   "g": "telur"
+  },
+  {
+   "id": "kopi",
+   "nama": "Ampas kopi",
+   "w": "o",
+   "tk": 2,
+   "peran": "sw",
+   "jelas": "Ampas kopi berasal dari biji tumbuhan dan mudah terurai.",
+   "aksi": "Taburkan ke komposter atau campurkan dengan tanah pot.",
+   "g": "kopi"
+  },
+  {
+   "id": "udang",
+   "nama": "Kulit udang",
+   "w": "o",
+   "tk": 2,
+   "peran": "psw",
+   "jelas": "Kulit udang adalah sisa dapur yang bisa terurai.",
+   "aksi": "Olah menjadi kompos atau pakan maggot.",
+   "g": "udang"
+  },
+  {
+   "id": "tulang",
+   "nama": "Tulang ayam",
+   "w": "o",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Tulang ayam tetap organik walaupun keras. Ia hanya lebih lama terurai.",
+   "aksi": "Kubur atau masukkan ke lubang biopori, jangan dibuang ke saluran air.",
+   "g": "tulang"
+  },
+  {
+   "id": "sate",
+   "nama": "Tusuk sate bambu",
+   "w": "o",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Bambu berasal dari tumbuhan, jadi bisa terurai.",
+   "aksi": "Patahkan ujung tajamnya supaya tidak melukai petugas.",
+   "g": "sate"
+  },
+  {
+   "id": "pepes",
+   "nama": "Daun pembungkus pepes",
+   "w": "o",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Pembungkus ini daun pisang, bukan plastik. Jadi termasuk organik.",
+   "aksi": "Lepaskan staples atau karet, lalu masukkan ke komposter.",
+   "g": "pepes"
+  },
+  {
+   "id": "botol",
+   "nama": "Botol plastik",
+   "w": "d",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Botol plastik bisa diolah menjadi barang baru.",
+   "aksi": "Kosongkan, remukkan, lalu setor ke bank sampah.",
+   "g": "botol"
+  },
+  {
+   "id": "kardus",
+   "nama": "Kardus bekas",
+   "w": "d",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Kardus bisa didaur ulang menjadi kertas baru.",
+   "aksi": "Lipat dan jaga tetap kering supaya nilai jualnya tidak turun.",
+   "g": "kardus"
+  },
+  {
+   "id": "kaleng",
+   "nama": "Kaleng minuman",
+   "w": "d",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Kaleng terbuat dari logam yang bisa dilebur lagi.",
+   "aksi": "Bilas dan gepengkan sebelum disetor ke bank sampah.",
+   "g": "kaleng"
+  },
+  {
+   "id": "koran",
+   "nama": "Koran bekas",
+   "w": "d",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Koran adalah kertas bersih yang bisa didaur ulang.",
+   "aksi": "Ikat rapi dan simpan di tempat kering.",
+   "g": "koran"
+  },
+  {
+   "id": "buku",
+   "nama": "Buku tulis bekas",
+   "w": "d",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Kertas buku bisa diolah menjadi kertas baru.",
+   "aksi": "Pakai dulu halaman kosongnya, baru setor ke bank sampah.",
+   "g": "buku"
+  },
+  {
+   "id": "kaca",
+   "nama": "Botol kaca",
+   "w": "d",
+   "tk": 2,
+   "peran": "psw",
+   "jelas": "Kaca bisa dilebur dan dibentuk lagi berkali-kali.",
+   "aksi": "Bilas dan simpan utuh. Bungkus jika pecah.",
+   "g": "kaca"
+  },
+  {
+   "id": "gelas",
+   "nama": "Gelas plastik",
+   "w": "d",
+   "tk": 2,
+   "peran": "psw",
+   "jelas": "Gelas plastik bersih bisa didaur ulang.",
+   "aksi": "Buang sisa minuman dan bilas sebentar.",
+   "g": "gelas"
+  },
+  {
+   "id": "kresek",
+   "nama": "Kantong plastik bersih",
+   "w": "d",
+   "tk": 2,
+   "peran": "sw",
+   "jelas": "Kantong plastik yang bersih masih bisa dipakai atau didaur ulang.",
+   "aksi": "Pakai lagi dulu. Lain kali bawa kantong belanja sendiri.",
+   "g": "kresek"
+  },
+  {
+   "id": "panci",
+   "nama": "Panci rusak",
+   "w": "d",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Panci terbuat dari logam yang laku dijual untuk dilebur.",
+   "aksi": "Setor ke bank sampah atau jual ke pelapak.",
+   "g": "panci"
+  },
+  {
+   "id": "jelantah",
+   "nama": "Minyak jelantah",
+   "w": "d",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Jelantah bisa diolah lagi, dan bank sampah menerimanya.",
+   "aksi": "Dinginkan, saring, dan simpan dalam botol. Jangan dituang ke wastafel.",
+   "g": "jelantah"
+  },
+  {
+   "id": "susu",
+   "nama": "Kotak susu",
+   "w": "d",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Lapisan kertas pada kotak susu bisa dipisahkan dan didaur ulang.",
+   "aksi": "Kosongkan, bilas, lipat, lalu tanyakan ke bank sampah setempat.",
+   "g": "susu"
+  },
+  {
+   "id": "baterai",
+   "nama": "Baterai bekas",
+   "w": "b",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Baterai termasuk B3, jangan dicampur sampah lain.",
+   "aksi": "Kumpulkan di wadah kering dan serahkan ke titik pengumpulan B3.",
+   "g": "baterai"
+  },
+  {
+   "id": "lampu",
+   "nama": "Lampu bekas",
+   "w": "b",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Lampu bisa mengandung bahan berbahaya dan mudah pecah.",
+   "aksi": "Bungkus dengan koran dan beri tanda sebelum diserahkan.",
+   "g": "lampu"
+  },
+  {
+   "id": "pembersih",
+   "nama": "Botol cairan pembersih",
+   "w": "b",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Cairan pembersih bisa melukai kulit dan mata. Minta bantuan orang dewasa.",
+   "aksi": "Biarkan di kemasan aslinya dan jangan mencampur dua cairan.",
+   "g": "pembersih"
+  },
+  {
+   "id": "semprot",
+   "nama": "Semprotan nyamuk",
+   "w": "b",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Semprotan nyamuk berisi racun serangga, jadi termasuk B3.",
+   "aksi": "Jangan ditusuk atau dibakar karena kalengnya bisa meledak.",
+   "g": "semprot"
+  },
+  {
+   "id": "obat",
+   "nama": "Obat kedaluwarsa",
+   "w": "b",
+   "tk": 2,
+   "peran": "psw",
+   "jelas": "Obat yang sudah lewat tanggalnya berbahaya jika diminum.",
+   "aksi": "Jangan dibuang ke saluran air. Tanyakan pengembaliannya ke apotek atau puskesmas.",
+   "g": "obat"
+  },
+  {
+   "id": "oli",
+   "nama": "Oli kotor",
+   "w": "b",
+   "tk": 2,
+   "peran": "sw",
+   "jelas": "Oli kotor mencemari tanah dan air, jadi termasuk B3.",
+   "aksi": "Tampung dalam wadah tertutup dan serahkan ke bengkel.",
+   "g": "oli"
+  },
+  {
+   "id": "hp",
+   "nama": "HP rusak",
+   "w": "b",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Baterai dan komponen HP mengandung logam berbahaya.",
+   "aksi": "Hapus datanya, lalu serahkan ke tempat pengumpulan sampah elektronik.",
+   "g": "hp"
+  },
+  {
+   "id": "powerbank",
+   "nama": "Power bank rusak",
+   "w": "b",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Di dalam power bank ada baterai litium yang bisa terbakar.",
+   "aksi": "Jangan dibongkar. Simpan jauh dari panas sampai diserahkan.",
+   "g": "powerbank"
+  },
+  {
+   "id": "cat",
+   "nama": "Sisa cat kaleng",
+   "w": "b",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Kalengnya memang logam, tetapi sisa catnya mengandung bahan kimia berbahaya.",
+   "aksi": "Tutup rapat dan pisahkan dari kaleng minuman.",
+   "g": "cat"
+  },
+  {
+   "id": "termometer",
+   "nama": "Termometer raksa",
+   "w": "b",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Raksa di dalam termometer sangat beracun.",
+   "aksi": "Jika pecah, jangan disentuh. Buka jendela dan jauhkan anak-anak.",
+   "g": "termometer"
+  },
+  {
+   "id": "popok",
+   "nama": "Popok bekas",
+   "w": "r",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Popok kotor tidak bisa dikompos atau didaur ulang.",
+   "aksi": "Buang isinya ke kloset, gulung rapat, lalu serahkan ke petugas.",
+   "g": "popok"
+  },
+  {
+   "id": "styrofoam",
+   "nama": "Kotak styrofoam",
+   "w": "r",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Styrofoam sulit didaur ulang dan sangat lama hancur.",
+   "aksi": "Kurangi dengan membawa kotak makan sendiri.",
+   "g": "styrofoam"
+  },
+  {
+   "id": "tisu",
+   "nama": "Tisu kotor",
+   "w": "r",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Tisu kotor tidak bisa didaur ulang menjadi kertas.",
+   "aksi": "Ganti dengan lap kain yang bisa dicuci.",
+   "g": "tisu"
+  },
+  {
+   "id": "sachet",
+   "nama": "Bungkus sachet",
+   "w": "r",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Sachet terbuat dari lapisan yang menempel, jadi sulit didaur ulang.",
+   "aksi": "Pilih kemasan besar atau isi ulang untuk menguranginya.",
+   "g": "sachet"
+  },
+  {
+   "id": "karet",
+   "nama": "Permen karet",
+   "w": "r",
+   "tk": 1,
+   "peran": "psw",
+   "jelas": "Permen karet tidak membusuk dan tidak bisa didaur ulang.",
+   "aksi": "Bungkus dengan kertas dulu supaya tidak lengket di mana-mana.",
+   "g": "karet"
+  },
+  {
+   "id": "masker",
+   "nama": "Masker bekas",
+   "w": "r",
+   "tk": 2,
+   "peran": "psw",
+   "jelas": "Masker bekas kotor dan tidak bisa didaur ulang.",
+   "aksi": "Gunting talinya, bungkus, lalu serahkan ke petugas.",
+   "g": "masker"
+  },
+  {
+   "id": "pembalut",
+   "nama": "Pembalut bekas",
+   "w": "r",
+   "tk": 2,
+   "peran": "sw",
+   "jelas": "Pembalut bekas tidak bisa dikompos atau didaur ulang.",
+   "aksi": "Bungkus rapat sebelum diserahkan ke petugas pengangkut.",
+   "g": "pembalut"
+  },
+  {
+   "id": "rokok",
+   "nama": "Puntung rokok",
+   "w": "r",
+   "tk": 2,
+   "peran": "sw",
+   "jelas": "Filter rokok mengandung plastik dan racun, tidak bisa didaur ulang.",
+   "aksi": "Pastikan apinya padam. Jangan dibuang ke selokan.",
+   "g": "rokok"
+  },
+  {
+   "id": "struk",
+   "nama": "Struk belanja",
+   "w": "r",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Struk memakai kertas termal berlapis bahan kimia, bukan kertas biasa.",
+   "aksi": "Pilih struk digital jika tersedia.",
+   "g": "struk"
+  },
+  {
+   "id": "kertasnasi",
+   "nama": "Kertas nasi berminyak",
+   "w": "r",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Kertas yang berlapis plastik dan terkena minyak tidak bisa didaur ulang.",
+   "aksi": "Sisa nasinya masuk organik, kertasnya masuk residu.",
+   "g": "kertasnasi"
+  },
+  {
+   "id": "keramik",
+   "nama": "Pecahan piring keramik",
+   "w": "r",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Keramik tidak bisa dilebur bersama botol kaca.",
+   "aksi": "Bungkus dengan kertas tebal dan beri tanda \"pecahan\".",
+   "g": "keramik"
+  },
+  {
+   "id": "sikat",
+   "nama": "Sikat gigi bekas",
+   "w": "r",
+   "tk": 3,
+   "peran": "sw",
+   "jelas": "Sikat gigi terbuat dari beberapa bahan yang sulit dipisahkan.",
+   "aksi": "Pakai dulu untuk membersihkan sela-sela sebelum dibuang.",
+   "g": "sikat"
+  }
+ ]
+}
